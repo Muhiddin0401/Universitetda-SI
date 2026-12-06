@@ -1,0 +1,49 @@
+Kvant kompyuterlari: Hisoblash texnologiyalaridagi yangi inqilob va uning kelajagi**
+Zamonaviy axborot texnologiyalari olamida yuz berayotgan eng ulkan va hayratlanarli
+o'zgarishlardan biri bu — kvant kompyuterlarining yaratilishi va rivojlanishidir.
+O'nlab yillar davomida insoniyat an'anaviy kompyuterlarning ishlash tezligini
+oshirib, tranzistorlar hajmini kichraytirib keldi. Biroq, bu jarayon o'zining
+fizik chegarasiga yetib bormoqda. Aynan shu nuqtada kvant fizikasi qonuniyatlariga
+asoslangan mutlaqo yangicha hisoblash tizimi maydonga chiqadi. Kvant kompyuterlari
+shunchaki kuchliroq superkompyuter emas, balki ma'lumotlarni qayta ishlashning
+tubdan farq qiluvchi, aql bovar qilmas darajadagi yangi falsafasidir.
+
+An'anaviy kompyuterlar ma'lumotlarni bitlar yordamida qabul qiladi va qayta ishlaydi.
+Har bir bit yo "0", yoki "1" holatida bo'lishi mumkin. Kvant kompyuterlari esa
+ma'lumot o'lchov birligi sifatida "kubit" (kvant bit)lardan foydalanadi. Kvant
+mexanikasining "superpozitsiya" deb ataluvchi g'aroyib xususiyati tufayli, kubit
+bir vaqtning o'zida ham "0", ham "1" holatida bo'la oladi. Yana bir muhim xususiyat
+"kvant chigalligi" (entanglement) deb nomlanadi. Bunda ikki kubit bir-biriga shunday
+bog'lanadiki, ularning orasidagi masofa qanchalik uzoq bo'lmasin, birining holati
+o'zgarsa, ikkinchisi ham shu zahoti unga mos ravishda o'zgaradi. Ushbu ikki xususiyat
+kvant kompyuterlariga bir vaqtning o'zida millionlab ehtimoliy variantlarni hisoblab
+chiqish va parallel amallarni cheksiz tezlikda bajarish imkonini beradi.
+
+Kvant kompyuterlarining amaliyotga to'liq tatbiq etilishi ko'plab sohalarda chinakam
+inqilob yasashi kutilmoqda. Masalan, tibbiyot va farmatsevtika sohasida yangi
+dorilarni kashf etish jarayoni o'nlab yillarni va milliardlab mablag'ni talab qiladi.
+Kvant tizimlari esa murakkab molekulalar va oqsillarning o'zaro ta'sirini soniyalar
+ichida aniq modellashtirib, bedavo kasalliklarga qarshi dori vositalarini tezkor
+yaratish imkonini beradi. Iqtisodiyotda murakkab moliya bozorlarini prognoz qilish,
+logistikada esa butun dunyo bo'ylab millionlab transport marshrutlarini bir zumda
+optimallashtirish kabi amallar oddiy kompyuterlar uchun imkonsiz, ammo kvant
+tizimlari uchun oddiy vazifaga aylanadi.
+
+Shu bilan bir qatorda, kvant texnologiyalari zamonaviy kiberxavfsizlik tizimi
+uchun ulkan xavf tug'dirishi ham e'tirof etilmoqda. Hozirgi kunda barcha bank
+va davlat sirlarini himoya qiluvchi kriptografik shifrlarni buzish uchun eng kuchli
+superkompyuterlarga minglab yillar kerak bo'lsa, kvant kompyuteri bu vazifani bir
+necha soat yoki daqiqalarda uddalashi mumkin. Shuning uchun ham mutaxassislar
+hozirdanoq "post-kvant kriptografiyasi", ya'ni kvant kompyuterlari ham buza
+olmaydigan yangi avlod himoya tizimlarini ishlab chiqish ustida faol izlanishlar
+olib bormoqdalar. Bu esa butun internet arxitekturasini qaytadan qurishni talab etadi.
+
+Kvant texnologiyalarining shu qadar istiqbolli bo'lishiga qaramay, ularni keng
+ommaviy ishlab chiqarishga hali ertaroq. Asosiy muammo shundaki, kubitlar o'ta
+ta'sirchan bo'lib, atrof-muhitdagi eng kichik harorat o'zgarishi, magnit maydoni
+yoki hatto radiatsiya ham ularning holatini buzib yuborishi mumkin (dekogerensiya).
+Shu sababli, kvant protsessorlari mutlaq nol haroratga (-273 Selsiy) yaqin
+sharoitda, maxsus vakuum va magnit ekranli muzlatgichlarda saqlanishi kerak. Xulosa
+qilib aytganda, kvant kompyuterlari har bir xonadonga kirib bormasligi mumkin,
+ammo ular yaqin o'n yillikda insoniyatning eng murakkab muammolarini yechishda,
+koinotni o'rganishda va yirik ilmiy kashfiyotlarda asosiy qurolga aylanadi.

@@ -1,0 +1,65 @@
+**Narsalar interneti (IoT) texnologiyasi: Aqlli uylardan tortib aqlli shaharlargacha**
+
+Bugungi kunda texnologik taraqqiyotning eng istiqbolli va tez rivojlanayotgan
+yo'nalishlaridan biri bu "Narsalar interneti" (Internet of Things - IoT)
+konsepsiyasidir. Ushbu texnologiya jismoniy qurilmalar, maishiy texnika vositalari,
+transport vositalari va boshqa ob'ektlarning internet tarmog'iga ulanib,
+bir-biri bilan ma'lumot almashish va inson ishtirokisiz mustaqil ravishda
+muayyan vazifalarni bajarish imkoniyatini anglatadi. Oddiy qilib aytganda,
+IoT bu atrofimizdagi barcha jonsiz narsalarning "aqllilashishi" va yagona
+axborot tarmog'iga birlashishidir. Ushbu inqilobiy yondashuv nafaqat
+kundalik maishiy hayotimizni qulaylashtiradi, balki global miqyosda
+iqtisodiyot, sanoat va ekologiya kabi ko'plab sohalarda resurslarni
+tejashga hamda jarayonlarni optimallashtirishga mislsiz hissa qo'shmoqda.
+
+IoT texnologiyasining eng sodda va barchamizga tanish bo'lgan amaliy
+ko'rinishi bu — "aqlli uy" (Smart Home) tizimlaridir. Aqlli uylarda yoritish,
+isitish, xavfsizlik kameralari va hatto muzlatkich kabi maishiy texnikalar
+markazlashgan holda boshqariladi. Masalan, siz ishdan qaytishingizga yarim
+soat qolganda smartfoningiz orqali uydagi isitish tizimini yoqishingiz yoki
+konditsionerni kerakli haroratga moslashingiz mumkin. Tizim shuningdek, uydagi
+odamlar harakatini tahlil qilib, bo'sh xonalardagi chiroqlarni avtomatik o'chiradi.
+Bu esa elektr energiyasini sezilarli darajada tejash imkonini beradi. Bundan
+tashqari, muzlatkichingiz o'z-o'zidan ichidagi mahsulotlar yaroqlilik muddatini
+nazorat qilib, tugab borayotgan oziq-ovqatlar ro'yxatini to'g'ridan-to'g'ri
+sizning telefoningizga yuborishi bugungi kunda fantastika emas, balki real
+hayotiy jarayonga aylanib ulgurdi.
+
+Sanoat sohasida (Sanoat 4.0) esa Narsalar internetining o'rni yanada beqiyosdir.
+Sanoat IoT (IIoT) qurilmalari zavod va fabrikalardagi ishlab chiqarish
+uskunalarining holatini real vaqt rejimida (real-time) monitoring qilib boradi.
+Datchiklar uskunaning qizib ketishi, tebranish darajasi yoki moylash materiallari
+kamayganini oldindan sezib, ehtimoliy nosozlik haqida markaziy serverga
+xabar beradi. Bu jarayon "bashoratli texnik xizmat ko'rsatish" deb ataladi
+va u yirik avariyalarning hamda ishlab chiqarishning to'xtab qolishining oldini
+oladi. Natijada korxonalar millionlab dollar zarar ko'rishdan qutulib qoladi va
+ishlab chiqarish unumdorligi barqaror darajada saqlab qolinadi. Logistika
+va ta'minot zanjirida ham datchiklar yuklarning qayerda ekanligini, qanday
+haroratda saqlanayotganini daqiqama-daqiqa nazorat qilish imkonini bermoqda.
+
+IoT konsepsiyasining eng katta ko'lamdagi tatbig'i — bu "Aqlli shaharlar"
+(Smart Cities) loyihalaridir. Bunday shaharlarda barcha infratuzilma ob'ektlari
+yagona aqlli tarmoqqa ulangan bo'ladi. Aqlli svetoforlar chorrahalardagi
+tirbandlik darajasiga qarab qizil yoki yashil chiroq yonish vaqtini o'zi
+mustaqil ravishda tartibga soladi. Chiqindi qutilariga o'rnatilgan sensorlar
+ularning qanchalik to'lganligini kommunal xizmatlarga xabar qilib turadi,
+bu esa chiqindi tashuvchi mashinalarning yo'nalishini maqbullashtiradi va
+yonilg'i sarfini kamaytiradi. Shuningdek, aqlli suv va elektr ta'minoti
+tizimlari qayerdadir sizib chiqish yoki uzilish yuz bersa, muammoni darhol
+aniqlab, ta'mirlash brigadasiga avtomatik ravishda lokatsiyani yuboradi. Bunday
+yondashuv butun boshli megapolislarning faoliyatini samarali boshqarishga
+va shahar aholisi uchun maksimal darajada qulay yashash muhitini yaratishga
+xizmat qiladi.
+
+Biroq, Narsalar interneti texnologiyasining jadal kengayishi o'ziga yarasha
+jiddiy xavf-xatarlarni ham yuzaga keltirmoqda. Eng asosiy muammo bu —
+kiberxavfsizlik va shaxsiy ma'lumotlar maxfiyligidir. Tarmoqqa ulangan har
+qanday qurilma, xoh u bolalar o'yinchog'i bo'lsin, xoh uyning elektron qulfi,
+hakerlar uchun ochiq eshik vazifasini o'tashi mumkin. Tasavvur qiling, aqlli
+tizimga buzib kirilgan taqdirda jinoyatchilar nafaqat shaxsiy ma'lumotlarni
+o'g'irlashi, balki butun bir shaharning energiya ta'minotini izdan chiqarishi
+yoki transport tizimini falaj qilib qo'yishi ehtimoli mavjud. Shuning uchun,
+IoT texnologiyasini rivojlantirish bilan bir qatorda, qurilmalarning
+xavfsizlik protokollarini kuchaytirish, ma'lumotlarni shifrlash usullarini
+takomillashtirish va axborot himoyasining qat'iy standartlarini ishlab
+chiqish bugungi kunning eng kechiktirib bo'lmaydigan vazifalaridan biridir.

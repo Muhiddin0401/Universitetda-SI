@@ -1,0 +1,10 @@
+O'qituvchi dars o'tadi, o'quvchi esa yangi bilim oladi.
+O'quvchi dars paytida o'qituvchi aytgan bilim ustida ishlaydi.
+Yaxshi o'qituvchi har bir dars uchun yangi mavzu tayyorlaydi.
+Dasturchi yangi dastur yozadi, dastur server orqali ishlaydi.
+Server kompyuter bilan tarmoq orqali bog'lanadi.
+Kompyuter dastur yordamida katta hajmdagi ma'lumot ustida ishlaydi.
+Shifokor bemor ko'rigini o'tkazadi, kasallik shu paytda aniqlanadi.
+Bemor shifokor aytgan dorini ichsa, kasallik tezroq yo'qoladi.
+Futbolchi stadion maydonida o'yin o'tkazadi, muxlis esa qo'llab-quvvatlaydi.
+Murabbiy jamoa uchun yangi o'yin rejasini tayyorlaydi.

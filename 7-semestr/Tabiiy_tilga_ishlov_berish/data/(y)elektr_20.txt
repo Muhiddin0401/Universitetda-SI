@@ -1,0 +1,60 @@
+Elektr toki insoniyat sivilizatsiyasini tubdan o'zgartirgan eng muhim kashfiyotlardan biri
+hisoblanadi. Elektr energiyasi bugungi kunda sanoat, transport, aloqa va maishiy hayotning
+ajralmas qismiga aylangan. Elektr hodisalari qadimgi davrlardan beri ma'lum bo'lgan. Qadimgi
+Yunoniston olimlari yantarni ishqalash orqali kichik elektr zaryadlarini kuzatgan. Thales
+miloddan avval oltinchi asrda yantarning magnit xususiyatlarini qayd etgan. Biroq elektr
+hodisalarini ilmiy jihatdan o'rganish faqat XVII asrdan boshlangan. Uilyam Gilbert 1600-yilda
+"De Magnete" asarida elektr va magnit hodisalarini tizimli ravishda tavsiflab bergan. U
+"elektr" so'zini yunoncha "electron" ya'ni yantar so'zidan keltirib chiqargan. Benjamin
+Franklin 1752-yilda chaqmoqning elektr tabiatini isbotlagan. U havo uchirilmasi yordamida
+mashhur tajribasini o'tkazgan. Franklin musbat va manfiy zaryad tushunchalarini kiritgan.
+Alessandro Volta 1800-yilda birinchi kimyoviy elektr manbaini yaratdi. Volta ustuni deb
+nomlangan bu qurilma mis va rux plastinkalaridan iborat edi. Bu kashfiyot elektr tokini
+uzluksiz olish imkonini birinchi marta berdi. Georg Om 1827-yilda elektr tokining asosiy
+qonunini formulaladi. Om qonuniga ko'ra tok kuchi kuchlanishga to'g'ri, qarshilikka teskari
+proporsionaldir. Maykl Faradey 1831-yilda elektromagnit induksiya hodisasini kashf etdi.
+Bu kashfiyot elektr energiyasini ommaviy ishlab chiqarish asosini yaratdi. Faradey magnit
+maydonining o'zgarishi o'tkazgichda elektr tokini hosil qilishini isbotladi. Faradeyning
+induksiya qonuni zamonaviy generatorlarning ishlash tamoyilini belgilaydi. Jozef Genri ham
+mustaqil ravishda elektromagnit induksiyani kashf etgan. Elektromagnit induksiya tamoyili
+asosida ishlaydigan generatorlar bugungi kunda elektr energiyasining asosiy manbai hisoblanadi.
+Generator mexanik energiyani elektr energiyasiga aylantiradi. Rotor va stator generatorning
+asosiy qismlaridir. Rotor aylanma harakat qiladi va magnit maydonini o'zgartiradi. Stator
+g'altaklarida esa elektr yurituvchi kuch hosil bo'ladi. Zamonaviy elektr stansiyalari turli
+energiya manbalaridan foydalanadi. Issiqlik elektr stansiyalari ko'mir, tabiiy gaz yoki
+mazut yoqish orqali ishlaydi. Yoqilg'i yonishi natijasida hosil bo'lgan issiqlik suvni
+bug'ga aylantiradi. Bug' turbina parraklarini aylantiradi va generatorni harakatga keltiradi.
+Dunyodagi elektr energiyasining katta qismi hali ham issiqlik stansiyalarida ishlab chiqariladi.
+Gidroelektr stansiyalari suv oqimi energiyasidan foydalanadi. Suv balandlikdan pastga tushib,
+turbinani aylantiradi. Gidroelektr stansiyalari ekologik toza energiya manbai hisoblanadi.
+Ular atmosferaga zararli gazlar chiqarmaydi. O'zbekistonda Chorvoq GES va boshqa gidroelektr
+stansiyalar faoliyat yuritadi. Atom elektr stansiyalari yadro reaksiyasi natijasida issiqlik
+energiyasini hosil qiladi. Uranning bo'linish reaksiyasi ulkan miqdorda energiya ajratadi.
+Atom stansiyalari uglerod dioksid chiqarmaydi, biroq radioaktiv chiqindilar muammosi mavjud.
+Xavfsizlik masalalari atom energetikasida eng muhim masala hisoblanadi. Chernobil va
+Fukushima halokatlari atom energetikasining xavflarini ko'rsatdi. Quyosh energiyasi
+qayta tiklanuvchi energiya manbalarining eng istiqbollisi hisoblanadi. Quyosh panellari
+fotoelektr effekti asosida ishlaydi. Yarimo'tkazgich materiallar quyosh nurini elektr
+tokiga aylantiradi. Kremniy quyosh panellarining asosiy materiali hisoblanadi. So'nggi
+o'n yilda quyosh panellarining narxi sezilarli darajada pasaydi. Shamol energiyasi ham
+qayta tiklanuvchi manbalar qatoriga kiradi. Shamol turbinalari shamol kinetik energiyasini
+elektr energiyasiga aylantiradi. Zamonaviy shamol turbinalari yuz metr va undan baland
+bo'ladi. Offshor shamol stansiyalari dengiz ustida quriladi va kuchli shamoldan foydalanadi.
+Geotermal energiya yer osti issiqlik manbalaridan elektr ishlab chiqarishga asoslanadi.
+Islandiya geotermal energiyadan keng foydalanadigan mamlakatlardan biridir. Okean to'lqinlari
+va oqimlari ham elektr energiyasi manbai sifatida o'rganilmoqda. Vodorod energetikasi
+kelajakning istiqbolli yo'nalishlaridan biri hisoblanadi. Elektr energiyasini uzatish va
+taqsimlash alohida texnik vazifa hisoblanadi. Yuqori kuchlanishli elektr uzatish liniyalari
+energiyani uzoq masofalarga yetkazadi. Transformatorlar kuchlanishni oshirish va pasaytirish
+uchun ishlatiladi. Nikola Tesla o'zgaruvchan tok tizimini ishlab chiqqan. Tomas Edison esa
+doimiy tok tizimini targ'ib qilgan. Bu ikki olim o'rtasidagi raqobat "toklar urushi" deb
+nomlangan. O'zgaruvchan tok uzatishda samaraliroq bo'lgani uchun g'alaba qozongan. Zamonaviy
+elektr tarmoqlari aqlli texnologiyalar bilan jihozlanmoqda. Aqlli tarmoqlar energiya
+iste'molini real vaqtda boshqarish imkonini beradi. Elektr energiyasini saqlash masalasi
+qayta tiklanuvchi manbalar uchun juda muhimdir. Litiy-ion batareyalar energiya saqlashning
+asosiy vositasi hisoblanadi. O'zbekistonda quyosh va shamol stansiyalari qurilishi jadal
+davom etmoqda. Mamlakat qayta tiklanuvchi energiya ulushini oshirishni rejalashtirmoqda.
+Elektr toki kashf etilganidan buyon insoniyat hayoti tubdan o'zgardi. Elektr yoritish,
+isitish, sovutish va sanoat jarayonlarining asosiga aylandi. Kelajakda elektr energiyasi
+yanada toza, arzon va samarali bo'lishi kutilmoqda. Elektr toki sivilizatsiyaning hayot
+tomiri bo'lib qolaveradi.

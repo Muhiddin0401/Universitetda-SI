@@ -1,0 +1,54 @@
+**Blokcheyn texnologiyasi: Raqamli ishonch va markazlashmagan iqtisodiyot kelajagi**
+
+Zamonaviy moliya va axborot texnologiyalari olamida eng ko'p muhokama qilinayotgan
+innovatsiyalardan biri bu shubhasiz blokcheyn (blockchain) texnologiyasidir.
+Garchi ko'pchilik uni faqatgina kriptovalyutalar, xususan Bitkoin bilan bog'lab
+tushunsa-da, aslida blokcheynning imkoniyatlari va qo'llanish ko'lami ancha
+kengroqdir. Blokcheyn — bu ma'lumotlarni saqlash va uzatishning taqsimlangan,
+markazlashmagan va yuqori darajada himoyalangan raqamli tizimi hisoblanadi.
+Bu tizimda barcha ma'lumotlar zanjir shaklida bir-biriga bog'langan bloklarda
+saqlanadi va ularni o'zgartirish yoki soxtalashtirish deyarli imkonsizdir.
+
+Texnologiyaning ishlash prinsipi uning nomidanoq ma'lum: "block" (blok) va
+"chain" (zanjir). Har bir yangi ma'lumot (masalan, pul o'tkazmasi, shartnoma
+yoki hujjat) yangi blokni tashkil etadi. Bu blok o'zidan oldingi blokning
+kriptografik xeshini (noyob kodini) o'z ichiga oladi va shu tariqa uzilmas
+zanjir hosil bo'ladi. Tizimning eng muhim xususiyati shundaki, bu zanjir
+qandaydir yagona markaziy serverda emas, balki tarmoqqa ulangan minglab yoki
+millionlab kompyuterlarda (tugunlarda) bir vaqtning o'zida saqlanadi.
+Shu sababli, haker tizimni buzib kirib, bitta kompyuterdagi ma'lumotni
+o'zgartirgan taqdirda ham, tarmoqdagi qolgan kompyuterlar bu o'zgarishni
+rad etadi va ma'lumotning aslligi saqlab qolinadi.
+
+Blokcheynning bu qadar mashhur bo'lishiga uning an'anaviy vositachilarni
+(banklar, notariuslar, davlat reyestrlari) jarayondan chiqarib tashlashi sabab
+bo'lmoqda. Masalan, ikki shaxs o'rtasida pul o'tkazish uchun odatda bank
+xizmati talab etiladi va bank o'z xizmati uchun komissiya oladi. Blokcheyn esa
+bu amaliyotni to'g'ridan-to'g'ri (peer-to-peer) amalga oshirish imkonini beradi.
+Buning natijasida operatsiyalar tezlashadi, xarajatlar qisqaradi va jarayon
+mutlaq shaffoflashadi. Ayniqsa, "aqlli shartnomalar" (smart contracts)
+funksiyasi orqali shartlarning bajarilishini avtomatlashtirish biznesda
+ulkan burilish yasamoqda. Shartnoma shartlari bajarilishi bilanoq, tizim inson
+aralashuvisiz to'lovni avtomatik tarzda o'tkazib beradi.
+
+Moliya sektoridan tashqari, blokcheyn ta'minot zanjiri (logistika) sohasida
+ham inqilobiy o'zgarishlar qilmoqda. Endilikda iste'molchi do'kondan sotib
+olayotgan mahsulotining (masalan, kiyim yoki oziq-ovqat) qaysi davlatda,
+qanday sharoitda ishlab chiqarilgani va do'kongacha bo'lgan barcha yo'lini
+smartfoni orqali aniq kuzatishi mumkin. Barcha ma'lumotlar blokcheynga yozib
+boriladi va uni hech kim orqaga qaytib o'zgartira olmaydi. Bu esa iste'molchi
+huquqlarini himoya qilish, kontrafakt (soxta) mahsulotlarga qarshi kurashish va
+sifatni kafolatlashda eng samarali vositaga aylanmoqda. Sog'liqni saqlash,
+saylov tizimlari va intellektual mulk himoyasi ham blokcheyn orqali yangicha
+ko'rinish olmoqda.
+
+Albatta, ushbu texnologiyaning ham o'ziga yarasha kamchiliklari va yechimini
+kutayotgan muammolari yo'q emas. Tranzaksiyalarni tasdiqlash uchun (ayniqsa
+Proof of Work tizimida) juda katta miqdorda elektr energiyasi sarflanadi,
+bu esa ekologiyaga salbiy ta'sir ko'rsatadi. Bundan tashqari, tarmoqning
+o'tkazuvchanligi (bir soniyada amalga oshiriladigan operatsiyalar soni)
+an'anaviy to'lov tizimlariga qaraganda hali ham past. Hukumatlar tomonidan
+kripto-aktivlarni huquqiy tartibga solish borasidagi noaniqliklar ham
+texnologiyaning keng joriy etilishiga to'sqinlik qilmoqda. Shunga qaramay,
+blokcheyn ishonch tushunchasini to'liq raqamlashtirgan va kelajak iqtisodiyoti
+poydevori bo'lishga eng asosiy da'vogar texnologiya bo'lib qolaveradi.

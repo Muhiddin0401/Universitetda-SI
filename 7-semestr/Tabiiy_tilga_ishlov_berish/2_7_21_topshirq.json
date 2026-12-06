@@ -1,0 +1,29 @@
+{
+  "texts": [
+    {
+      "id": 1,
+      "topic": "Ta'lim",
+      "text": "Zamonaviy maktabda o'qituvchi va o'quvchi hamkorlikda ishlaydi. Har bir dars o'quvchining bilimini oshirishga xizmat qiladi. O'qituvchi yangi mavzuni tushuntirgach, o'quvchilar topshiriq bajaradi va bilimini mustahkamlaydi. Dars oxirida o'qituvchi o'zlashtirish darajasini baholaydi. Yaxshi dars o'quvchida mustaqil fikrlashni va o'rganishga qiziqishni uyg'otadi."
+    },
+    {
+      "id": 2,
+      "topic": "Texnologiya",
+      "text": "Kompyuter tarmog'i orqali bir nechta server o'zaro bog'lanadi. Dasturchi yangi dastur yozib, uni server va tarmoq orqali ishga tushiradi. Har bir algoritm katta hajmdagi ma'lumotlarni tez va aniq qayta ishlashi kerak. Kompyuter quvvati oshgani sari dastur va algoritmlar ham murakkablashib boradi. Xavfsizlik uchun tarmoq va server doimiy nazorat qilinadi."
+    },
+    {
+      "id": 3,
+      "topic": "Sog'liq",
+      "text": "Shifokor har bir bemorni diqqat bilan ko'rikdan o'tkazadi va kasallikni erta aniqlashga harakat qiladi. Bemor shifokor tavsiyalariga amal qilsa, davolash tezroq natija beradi. Muntazam tibbiy ko'rik kasallikning oldini olishga yordam beradi. To'g'ri ovqatlanish va harakat sog'liq uchun muhim, shuning uchun shifokorlar buni doim maslahat beradi."
+    },
+    {
+      "id": 4,
+      "topic": "Sport",
+      "text": "Futbol bo'yicha jahon chempionati millionlab muxlislarni stadionga va televizor oldiga to'playdi. Murabbiy jamoani taktik jihatdan tayyorlaydi, futbolchilar esa muntazam mashq qiladi. Hakam o'yin qoidalariga rioya etilishini nazorat qiladi. Gol urilganda stadiondagi muxlislar baravar xursand bo'ladi va jamoani qo'llab-quvvatlaydi."
+    },
+    {
+      "id": 5,
+      "topic": "Iqtisodiyot",
+      "text": "Mamlakat iqtisodiyoti so'nggi yillarda barqaror o'sdi. Inflyatsiya darajasini markaziy bank nazorat qiladi, soliq islohotlari esa tadbirkorlarga qulaylik yaratadi. Eksport hajmi oshgani sari valyuta zaxiralari mustahkamlanadi. Yangi investitsiyalar ish o'rinlarini ko'paytiradi va aholi daromadini oshiradi, bozor raqobati esa narxlarni barqaror ushlab turadi."
+    }
+  ]
+}

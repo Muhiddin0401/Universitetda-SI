@@ -1,0 +1,41 @@
+**Raqamli iqtisodiyot sharoitida kiberxavfsizlik va ma'lumotlar daxlsizligi**
+
+Zamonaviy axborot texnologiyalari va raqamli iqtisodiyotning shiddat bilan
+rivojlanishi jamiyat hayotiga misli ko'rilmagan qulayliklar olib kirish bilan
+bir qatorda, kiberxavfsizlik masalasini global darajadagi eng dolzarb
+muammolardan biriga aylantirdi. Bugungi kunda davlat boshqaruvi, moliya
+sektori, ta'lim, sog'liqni saqlash va hatto kundalik maishiy hayotimiz ham
+to'liq internet tarmog'iga va raqamli infratuzilmaga bog'lanib ulgurgan.
+Bunday sharoitda axborot tizimlarining uzluksiz ishlashini ta'minlash va
+shaxsiy ma'lumotlar daxlsizligini saqlash nafaqat texnik, balki o'ta
+muhim ijtimoiy-huquqiy ahamiyat kasb etadi.
+
+Kibermakondagi tahdidlar kundan-kunga murakkablashib, ularning ko'lami
+kengayib bormoqda. Kiberjinoyatchilar tomonidan qo'llanilayotgan turli
+xildagi zararli dasturlar (malware), to'lov talab qiluvchi viruslar
+(ransomware) va ijtimoiy muhandislikka asoslangan firibgarlik (phishing)
+hujumlari yirik korporatsiyalarni ham, oddiy foydalanuvchilarni ham
+birdek nishonga olmoqda. Shaxsiy ma'lumotlarning o'g'irlanishi, moliyaviy
+yo'qotishlar va tizimlarning izdan chiqishi natijasida yetkazilayotgan
+zararlar miqdori yildan-yilga milliardlab dollarni tashkil etmoqda. Bu
+esa axborot xavfsizligiga doir yondashuvlarni tubdan qayta ko'rib chiqishni
+talab qiladi.
+
+Ma'lumotlar xavfsizligini ta'minlashda texnik yechimlar bilan bir qatorda,
+inson omili eng muhim halqa hisoblanadi. Axborot tizimlarini himoya
+qilishda qanchalik mukammal kriptografik shifrlash usullari, ko'p bosqichli
+autentifikatsiya (MFA) va sun'iy intellektga asoslangan tahlil tizimlari
+qo'llanilmasin, foydalanuvchilarning kibergigiyena qoidalariga amal
+qilmasligi barcha choralarni yo'qqa chiqarishi mumkin. Shuning uchun, aholi
+va xodimlar o'rtasida axborot xavfsizligi madaniyatini shakllantirish,
+tarmoqdagi har bir harakatning oqibatini to'g'ri baholashga o'rgatish
+kiberhujumlarning oldini olishdagi eng samarali usul bo'lib qolmoqda.
+
+Xulosa qilib aytganda, kiberxavfsizlik — bu bir marta sotib olinib, sozlab
+qo'yiladigan tayyor mahsulot emas, balki doimiy nazorat, yangilanish va
+takomillashib borishni talab qiluvchi uzluksiz jarayondir. Raqamli dunyoda
+mutlaq xavfsizlikni ta'minlash imkonsiz bo'lsa-da, ehtimoliy xavflarni
+to'g'ri baholash, xatarlarni boshqarish va hujum yuz berganda tezkor
+tiklanish choralarini ko'rish orqali zararni minimal darajaga tushirish
+mumkin. Rivojlangan raqamli kelajakni qurish yo'lidagi har qanday qadam,
+avvalo, ishonchli himoya poydevoriga asoslanishi shart.
