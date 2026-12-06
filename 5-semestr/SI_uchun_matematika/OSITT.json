@@ -1,0 +1,57 @@
+[
+  {
+    "nomi": "Oliy matematika asoslari",
+    "muallif": "G. Polya",
+    "baholar": {
+      "matematika": 5,
+      "fizika": 4,
+      "dasturlash": 2,
+      "til": 2,
+      "tarix": 3
+    }
+  },
+  {
+    "nomi": "Fizika olamiga sayohat",
+    "muallif": "Stephen Hawking",
+    "baholar": {
+      "matematika": 4,
+      "fizika": 5,
+      "dasturlash": 2,
+      "til": 3,
+      "tarix": 2
+    }
+  },
+  {
+    "nomi": "Algoritmlar va dasturlash",
+    "muallif": "Donald Knuth",
+    "baholar": {
+      "matematika": 4,
+      "fizika": 2,
+      "dasturlash": 5,
+      "til": 2,
+      "tarix": 3
+    }
+  },
+  {
+    "nomi": "Sivilizatsiyalar tarixi",
+    "muallif": "Will Durant",
+    "baholar": {
+      "matematika": 2,
+      "fizika": 2,
+      "dasturlash": 3,
+      "til": 3,
+      "tarix": 5
+    }
+  },
+  {
+    "nomi": "Fan va tilning rivoji",
+    "muallif": "Noam Chomsky",
+    "baholar": {
+      "matematika": 2,
+      "fizika": 3,
+      "dasturlash": 2,
+      "til": 5,
+      "tarix": 4
+    }
+  }
+]

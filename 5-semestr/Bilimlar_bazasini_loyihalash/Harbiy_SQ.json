@@ -1,0 +1,86 @@
+{
+  "branches": [
+    {
+      "name": "Quruqlik qo‘shinlari",
+      "conditions": [
+        "Intizom = bor",
+        "Taktik fikrlash = yaxshi",
+        "Turli sharoitda yashab qolish = qoniqarli"
+      ],
+      "sub_units": [
+        {
+          "name": "Piyoda qo‘shini",
+          "extra": "Yaqin jang qila olish = yaxshi"
+        },
+        {
+          "name": "Tank qo‘shini",
+          "extra": "Zirhli texnika boshqara olish = qoniqarli"
+        },
+        {
+          "name": "Artileriya qo‘shini",
+          "extra": "Hisob-kitob qobiliyati = yaxshi"
+        },
+        {
+          "name": "Muhandis qo‘shini",
+          "extra": "Qurulish-texnik ishlar = qoniqarli"
+        }
+      ]
+    },
+    {
+      "name": "Harbiy-havo qo‘shinlari",
+      "conditions": [
+        "Diqqat = yaxshi",
+        "Texnik bilim = qoniqarli",
+        "Koordinata bilan ishlash = yaxshi"
+      ],
+      "sub_units": [
+        {
+          "name": "Harbiy uchuvchilar qo‘shini",
+          "extra": "Parvoz taj. = bor"
+        },
+        {
+          "name": "Havo mudofaa qo‘shini",
+          "extra": "Radar bilan ishlash taj. = qoniqarli"
+        },
+        {
+          "name": "Dron operatorlik qo‘shini",
+          "extra": "Masofadan kuzatish taj. = yaxshi"
+        },
+        {
+          "name": "Havo-desant qo‘shini",
+          "extra": "Parashut bilan sakrash taj. = bor"
+        }
+      ]
+    },
+    {
+      "name": "Dengiz qo‘shinlari",
+      "conditions": [
+        "Sabr qobiliyati = yaxshi",
+        "Suzish = yaxshi",
+        "Dengiz muhitiga moslashganlik = qoniqarli"
+      ],
+      "sub_units": [
+        {
+          "name": "Dengiz piyodalari",
+          "extra": "Desant amaliyoti = bor"
+        },
+        {
+          "name": "Kema ekipaji",
+          "extra": "Navigatsiya bilan ishlash taj. = yaxshi"
+        },
+        {
+          "name": "Suvosti kemachilari",
+          "extra": "Yopiq joyda uzoq yashash taj. = qoniqarli"
+        },
+        {
+          "name": "Maxsus kuchlar (SEAL)",
+          "extra": "Suv ostidan hujum taj. = yaxshi"
+        }
+      ]
+    }
+  ],
+  "special_combination": {
+    "result": "Harbiy Aviatushuvchi qo‘shini"
+  },
+  "fallback": "Tezkor tayyorlov markazi"
+}

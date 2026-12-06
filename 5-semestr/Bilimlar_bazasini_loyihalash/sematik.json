@@ -1,0 +1,104 @@
+[
+  {
+    "node": "O'qotar qurollar",
+    "relations": [
+      {"relation": "bu", "target": "Harbiy qurollar"},
+      {"relation": "foydalaniladi", "target": "Yaqin masofada"},
+      {"relation": "vazni", "target": "Yengil"}
+    ]
+  },
+  {
+    "node": "Pulemiyotlar",
+    "relations": [
+      {"relation": "bu", "target": "O'qotar qurollar"}
+    ]
+  },
+  {
+    "node": "Snayperlar",
+    "relations": [
+      {"relation": "bu", "target": "O'qotar qurollar"},
+      {"relation": "foydalaniladi", "target": "O'rta masofada"}
+    ]
+  },
+  {
+    "node": "AWP",
+    "relations": [
+      {"relation": "bu", "target": "Snayperlar"}
+    ]
+  },
+  {
+    "node": "Og'ir qurollar",
+    "relations": [
+      {"relation": "bu", "target": "Harbiy qurollar"},
+      {"relation": "hususiyati", "target": "Katta zarar yetkazish"},
+      {"relation": "vazni", "target": "Og'ir"},
+      {"relation": "tayyorlanadi", "target": "Og'ir metalldan"}
+    ]
+  },
+  {
+    "node": "Tanklar",
+    "relations": [
+      {"relation": "bu", "target": "Og'ir qurollar"}
+    ]
+  },
+  {
+    "node": "T-34",
+    "relations": [
+      {"relation": "bu", "target": "Tanklar"}
+    ]
+  },
+  {
+    "node": "Muhandislik texnikalari",
+    "relations": [
+      {"relation": "bu", "target": "Og'ir qurollar"},
+      {"relation": "hususiyati", "target": "Yo'l ochish"}
+    ]
+  },
+  {
+    "node": "Raketalar",
+    "relations": [
+      {"relation": "bu", "target": "Harbiy qurollar"},
+      {"relation": "turi", "target": "Uzoq masofali raketalar"},
+      {"relation": "nishon", "target": "Yer nishonlari"},
+      {"relation": "tayyorlanadi", "target": "Yengil metalldan"},
+      {"relation": "narxi", "target": "Baland"},
+      {"relation": "foydasi", "target": "Uzoq masofaga hujum qila olish"}
+    ]
+  },
+  {
+    "node": "Uzoq masofali raketalar",
+    "relations": [
+      {"relation": "vazifasi", "target": "1000 - 15000 kmga zarba"}
+    ]
+  },
+  {
+    "node": "Zenit raketalar",
+    "relations": [
+      {"relation": "bu", "target": "Raketalar"},
+      {"relation": "nishon", "target": "Havo nishonlari"}
+    ]
+  },
+  {
+    "node": "Havo qurollar",
+    "relations": [
+      {"relation": "bu", "target": "Harbiy qurollar"},
+      {"relation": "tayyorlanadi", "target": "Yengil metalldan"},
+      {"relation": "narxi", "target": "Baland"},
+      {"relation": "foydasi", "target": "Uzoq masofaga zarba beraolish"},
+      {"relation": "hususiyati", "target": "Havodan hujum qilish"}
+    ]
+  },
+  {
+    "node": "Qiruvchilar",
+    "relations": [
+      {"relation": "bu", "target": "Havo qurollar"}
+    ]
+  },
+  {
+    "node": "Razvedka dronlar",
+    "relations": [
+      {"relation": "bu", "target": "Havo qurollar"},
+      {"relation": "hususiyati", "target": "Kuzatish"}
+    ]
+  }
+]

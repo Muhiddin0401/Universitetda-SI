@@ -1,0 +1,32 @@
+1. O'qotar qurollar < bu > Harbiy qurollar
+2. O'qotar qurollar < foydalaniladi > Yaqin masofada
+3. O'qotar qurollar < vazni > Yengil
+4. Pulemiyotlar < bu > O'qotar qurollar
+5. Snayperlar < bu > O'qotar qurollar
+6. Snayperlar < foydalaniladi > O'rta masofada
+7. AWP < bu > Snayperlar
+8. Og'ir qurollar < bu > Harbiy qurollar
+9. Og'ir qurollar < hususiyati > Katta zarar yetkazish
+10. Og'ir qurollar < vazni > Og'ir
+11. Tanklar < bu > Og'ir qurollar
+12. T-34 < bu > Tanklar
+13. Og'ir qurollar < tayyorlanadi> Og'ir metalldan
+14. Muhandislik texnikalari < bu > Og'ir qurollar
+15. Muhandislik texnikalari < hususiyati > Yo'l ochish
+16. Raketalar < bu > Harbiy qurollar
+17. Raketalar < turi > Uzoq masofali raketalar
+18. Uzoq masofali raketalar < vazifasi > 1000 - 15000 kmga zarba
+19. Raketalar < nishon > Yer nishonlari 
+20. Zenit raketalar < bu > Raketalar
+21. Zenit raketalar < nishon > Havo nishonlari
+22. Raketalar < tayyorlanadi > Yengil metalldan
+23. Raketalar < narxi > Baland
+24. Raketalar < foydasi > Uzoq masofaga hujum qila olish
+25. Havo qurollar < bu > Harbiy qurollar
+26. Havo qurollar < tayyorlanadi > Yengil metalldan
+27. Havo qurollar < narxi > Baland
+28. Havo qurollar < foydasi > Uzoq masofaga zarba beraolish
+29. Havo qurollar < hususiyati > Havodan hujum qilish
+30. Qiruvchilar < bu > Havo qurollar
+31. Razvedka dronlar < bu > Havo qurollar
+32. Razvedka dronlar < hususiyati > Kuzatish
