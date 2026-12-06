@@ -1,0 +1,253 @@
+{% load static %}
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>GUU - Yangiliklar</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="Great Union University yangiliklari - So‘nggi tadbirlar, ilmiy yangiliklar va talabalar hayoti bilan tanishing.">
+    <meta name="keywords" content="Great Union University, GUU, yangiliklar, tadbirlar, ilmiy yangiliklar, talabalar hayoti">
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+</head>
+
+<body class="is-preload landing">
+    <div id="page-wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <h1 id="logo">
+                <a href="index.html">GUU</a>
+                <img src="images/GUULOGO.png" alt="GUU Logo" style="height: 40px; vertical-align: middle; margin-left: 10px;" />
+            </h1>
+            <nav id="nav">
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li>
+                        <a href="no-sidebar.html">Universitet</a>
+                        <ul>
+                            <li><a href="no-sidebar.html#tarix">Tarixi</a></li>
+                            <li><a href="no-sidebar.html#rektor">Rektor haqida</a></li>
+                            <li><a href="no-sidebar.html#fakultetlar">Fakultetlar</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="left-sidebar.html">Ta’lim</a>
+                        <ul>
+                            <li><a href="left-sidebar.html#bakalavriat">Bakalavriat</a></li>
+                            <li><a href="left-sidebar.html#magistratura">Magistratura</a></li>
+                            <li><a href="left-sidebar.html#doktorantura">Doktorantura</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="news.html">Yangiliklar</a></li>
+                    <li><a href="Login.html" class="button primary">Login</a></li>
+                    <li><a href="bitmaga.html" class="button primary">Aloqa</a></li>
+                    <li>
+                        <select onchange="location=this.value;">
+                            <option value="">O‘zbekcha</option>
+                            <option value="#">Русский</option>
+                            <option value="#">English</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="banner" style="background-image: url('images/Fon.jpg'); background-size: cover; background-position: center; position: relative; text-align: center; padding: 10px 0;">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1;"></div>
+            <div class="content" style="position: relative; z-index: 2;">
+                <header>
+                    <h2 style="color: #ffffff;">Great Union University Yangiliklari</h2>
+                    <p style="color: #cccccc;">So‘nggi tadbirlar, ilmiy yangiliklar va talabalar hayoti bilan tanishing</p>
+                </header>
+                <span class="image circular">
+                    <img src="images/Logo3.jfif" alt="Universitet kampusi" />
+                </span>
+            </div>
+        </section>
+
+        <!-- News -->
+        <section id="news" class="wrapper style1 special fade-up">
+            <div class="container">
+                <header class="major">
+                    <h2>So‘nggi yangiliklar va tadbirlar</h2>
+                    <p>Universitetdagi muhim voqealar bilan tanishing</p>
+                </header>
+
+                <!-- Kategoriyalar bo'yicha filtr tugmalari -->
+                <div class="news-filter">
+                    <button class="filter-btn active" data-category="all">Barchasi</button>
+                    <button class="filter-btn" data-category="tadbirlar">Tadbirlar</button>
+                    <button class="filter-btn" data-category="ilmiy">Ilmiy yangiliklar</button>
+                    <button class="filter-btn" data-category="talabalar">Talabalar hayoti</button>
+                </div>
+
+                <!-- Yangiliklar ro'yxati -->
+                <div class="news-list row">
+                    <!-- Yangilik 1 -->
+                    <div class="news-item col-4 col-12-medium" data-category="ilmiy">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>AI va Harbiy strategiyalar</h3>
+                            <p class="news-date">10-mart, 2051</p>
+                            <p>2052/2053-o‘quv yilida yangi yo‘nalish ochiladi. Ushbu yo‘nalishda talabalar AI texnologiyalari yordamida harbiy strategiyalarni o‘rganadilar.</p>
+                            <a href="news/ai-strategiya.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                    <!-- Yangilik 2 -->
+                    <div class="news-item col-4 col-12-medium" data-category="tadbirlar">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>Tanlov</h3>
+                            <p class="news-date">15-mart, 2051</p>
+                            <p>Talabalar uchun tanlov o‘tkaziladi. Tanlovda AI va tarix bo‘yicha loyihalar taqdim etiladi.</p>
+                            <a href="news/tanlov.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                    <!-- Yangilik 3 -->
+                    <div class="news-item col-4 col-12-medium" data-category="ilmiy">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>Ilmiy konferensiya</h3>
+                            <p class="news-date">20-aprel, 2051</p>
+                            <p>AI bo‘yicha xalqaro konferensiya o‘tkaziladi. Tadbirda dunyoning yetakchi olimlari ishtirok etadi.</p>
+                            <a href="news/konferensiya.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                    <!-- Yangilik 4 -->
+                    <div class="news-item col-4 col-12-medium" data-category="talabalar">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>Talabalar festivali</h3>
+                            <p class="news-date">5-may, 2051</p>
+                            <p>Universitet talabalari uchun yillik festival tashkil etiladi. Festivalda madaniy va sport tadbirlari bo‘lib o‘tadi.</p>
+                            <a href="news/festival.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                    <!-- Yangilik 5 -->
+                    <div class="news-item col-4 col-12-medium" data-category="tadbirlar">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>Xalqaro hamkorlik</h3>
+                            <p class="news-date">10-may, 2051</p>
+                            <p>GUU xalqaro universitetlar bilan hamkorlik memorandumi imzoladi. Ushbu hamkorlik talabalar almashinuvi dasturlarini o‘z ichiga oladi.</p>
+                            <a href="news/hamkorlik.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                    <!-- Yangilik 6 -->
+                    <div class="news-item col-4 col-12-medium" data-category="ilmiy">
+                        <div class="news-card">
+                            <div class="news-logo">
+                                <img src="images/news.jpg" alt="GUU Logo" />
+                            </div>
+                            <h3>AI tadqiqot loyihasi</h3>
+                            <p class="news-date">15-may, 2051</p>
+                            <p>Universitetda yangi AI tadqiqot loyihasi boshlandi. Loyiha astronomiya sohasida qo‘llaniladi.</p>
+                            <a href="news/ai-tadqiqot.html" class="button">Batafsil</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <ul class="icons">
+                <li><a href="https://x.com/GUU" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+                <li><a href="https://facebook.com/GUU" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+                <li><a href="https://youtube.com/@GUU" class="icon brands alt fa-youtube"><span class="label">YouTube</span></a></li>
+                <li><a href="#" class="icon solid alt fa-envelope email-link" data-email="GUU@university.uz"><span class="label">Email</span></a></li>
+            </ul>
+            <ul class="copyright">
+                <li>© 2050 Great Union University.</li>
+                <li>Aloqa: <span class="email-link" data-email="GUU@university.uz">GUU@university.uz</span> | +998 71 123-45-67</li>
+            </ul>
+        </footer>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="back-to-top" title="Sahifa boshiga qaytish">
+            <i class="fa fa-arrow-up"></i>
+        </a>
+
+    </div>
+
+    <!-- Scripts -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.dropotron.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Email manzillarini maxfiylashtirish
+        document.querySelectorAll('.email-link').forEach(link => {
+            const email = link.getAttribute('data-email');
+            link.setAttribute('href', `mailto:${email}`);
+            link.textContent = email;
+        });
+
+        // Yangiliklarni filtr qilish
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const category = this.getAttribute('data-category');
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+
+                const newsItems = document.querySelectorAll('.news-item');
+                newsItems.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Back to Top Button Functionality
+        document.querySelector('.back-to-top').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Show/Hide Back to Top Button on Scroll
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        // Smooth scroll to sections if navigated from another page
+        document.addEventListener('DOMContentLoaded', function() {
+            const hash = window.location.hash;
+            if (hash) {
+                const target = document.querySelector(hash);
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

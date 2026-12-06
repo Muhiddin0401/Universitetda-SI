@@ -1,0 +1,38 @@
+[
+    {
+        "Familiya": "Vali",
+        "Shahar": "Andijon",
+        "Manzil": {
+            "Kucha": "Gulzor",
+            "Uy": 14,
+            "Xonadon": 17
+        }
+    },
+    {
+        "Familiya": "G`ani",
+        "Shahar": "Toshkent",
+        "Manzil": {
+            "Kucha": "Gulzor",
+            "Uy": 14,
+            "Xonadon": 17
+        }
+    },
+    {
+        "Familiya": "Ali",
+        "Shahar": "Namangan",
+        "Manzil": {
+            "Kucha": "Yangiobod",
+            "Uy": 4,
+            "Xonadon": 7
+        }
+    },
+    {
+        "Familiya": "Botir",
+        "Shahar": "Farg`ona",
+        "Manzil": {
+            "Kucha": "Yangiobod",
+            "Uy": 4,
+            "Xonadon": 7
+        }
+    }
+]

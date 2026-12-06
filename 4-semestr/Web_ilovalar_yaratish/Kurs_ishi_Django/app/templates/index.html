@@ -1,0 +1,121 @@
+{% load static %}
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>Great Union University</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="Great Union University - 3000 yillik tarixiy merosga asoslangan zamonaviy ta’lim markazi. 2050-yildan beri o‘tmish va kelajakni bog‘laymiz.">
+    <meta name="keywords" content="Great Union University, GUU, ta’lim, AI, tarix, universitet">
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+</head>
+
+<body class="is-preload landing">
+    <div id="page-wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <h1 id="logo">
+                <a href="index.html">GUU</a>
+                <img src="images/GUULOGO.png" alt="GUU Logo" style="height: 40px; vertical-align: middle; margin-left: 10px;" />
+            </h1>
+            <nav id="nav">
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li>
+                        <a href="no-sidebar.html">Universitet</a>
+                        <ul>
+                            <li><a href="no-sidebar.html#tarix">Tarixi</a></li>
+                            <li><a href="no-sidebar.html#rektor">Rektor haqida</a></li>
+                            <li><a href="no-sidebar.html#fakultetlar">Fakultetlar</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="left-sidebar.html">Ta’lim</a>
+                        <ul>
+                            <li><a href="left-sidebar.html#bakalavriat">Bakalavriat</a></li>
+                            <li><a href="left-sidebar.html#magistratura">Magistratura</a></li>
+                            <li><a href="left-sidebar.html#doktorantura">Doktorantura</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="news.html">Yangiliklar</a></li>
+                    <li><a href="Login.html" class="button primary">Login</a></li>
+                    <li><a href="bitmaga.html" class="button primary">Aloqa</a></li>
+                    <li>
+                        <select onchange="location=this.value;">
+                            <option value="">O‘zbekcha</option>
+                            <option value="#">Русский</option>
+                            <option value="#">English</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="banner" style="background-image: url('images/Fon.jpg'); background-size: cover; background-position: center; position: relative; text-align: center; padding: 10px 0;">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1;"></div>
+            <div class="content" style="position: relative; z-index: 2;">
+                <header>
+                    <h2 style="color: #ffffff;">Welcome to Great Union University</h2>
+                    <p style="color: #cccccc;">3000 yillik tarixiy merosga asoslangan zamonaviy ta’lim markazi<br />2050-yilda tashkil etilganidan beri o‘tmish va kelajakni bog‘laymiz</p>
+                </header>
+                <span class="image circular">
+                    <img src="images/Logo4.png" alt="Universitet kampusi" />
+                </span>
+            </div>
+            <a href="#courses" class="goto-next scrolly">Keyingi</a>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <ul class="icons">
+                <li><a href="https://x.com/GUU" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+                <li><a href="https://facebook.com/GUU" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+                <li><a href="https://youtube.com/@GUU" class="icon brands alt fa-youtube"><span class="label">YouTube</span></a></li>
+                <li><a href="/cdn-cgi/l/email-protection#86e5f7f7e5f3a8f3fc" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+            </ul>
+            <ul class="copyright">
+                <li>© 2050 Great Union University.</li>
+                <li>Aloqa: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2c4b59594b5d024b404b51565c455954024f40">[email protected]</a> | +998 71 123-45-67</li>
+            </ul>
+        </footer>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="back-to-top" title="Sahifa boshiga qaytish">
+            <i class="fa fa-arrow-up"></i>
+        </a>
+
+    </div>
+
+    <!-- Scripts -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.dropotron.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Back to Top Button Functionality
+        document.querySelector('.back-to-top').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Show/Hide Back to Top Button on Scroll
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>

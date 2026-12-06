@@ -1,0 +1,89 @@
+[
+    {
+        "id": 1,
+        "is_barg": false,
+        "shart": "Jismoniy tayyorgarlik?",
+        "tanlovlar": ["Yaxshi", "O'rta", "Past"],
+        "natijalar": [2,3,4]
+    },
+    {
+        "id": 2,
+        "is_barg": false,
+        "shart": "Ekstremal sharoitlarda ishlashga tayyormisiz?",
+        "tanlovlar": ["Ha","Yo'q"],
+        "natijalar": [5,6]
+    },
+    {
+        "id": 3,
+        "is_barg": false,
+        "shart": "Texnikaga qiziqasizmi?",
+        "tanlovlar": ["Ha", "Yo'q"],
+        "natijalar": [7,8]
+    },
+    {
+        "id": 4,
+        "is_barg": false,
+        "shart": "Texnik va boshqaruv tizimiga qiziqasizmi?",
+        "tanlovlar": ["Ha", "Yo'q"],
+        "natijalar": [9,10]
+    },
+    {
+        "id": 5,
+        "is_barg": true,
+        "natija": "Dengiz piyodalariga olindingiz! Tabriklaymiz"
+    },
+    {
+        "id": 6,
+        "is_barg": false,
+        "shart": "Dengizda ishlashga tayyormisiz?",
+        "tanlovlar": ["Ha", "Yo'q"],
+        "natijalar": [11, 12]
+    },
+    {
+        "id": 7,
+        "is_barg": true,
+        "natija": "Aviatsiyaga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 8,
+        "is_barg": true,
+        "natija": "Piyoda qo'shinlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 9,
+        "is_barg": false,
+        "shart": "Muhandislik turini tanlang:",
+        "tanlovlar": ["Harbiy muhandislik", "Aloqa muhandisligi", "Kiberxavsizlik"],
+        "natijalar": [13,14,15]
+    },
+    {
+        "id": 10,
+        "is_barg": true,
+        "natija": "Razvedka qo'shinlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 11,
+        "is_barg": true,
+        "natija": "Flot qo'shinlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 12,
+        "is_barg": true,
+        "natija": "Maxsus harbiy quruqlik kuchlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 13,
+        "is_barg": true,
+        "natija": "Harbiy muhandislik kuchlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 14,
+        "is_barg": true,
+        "natija": "Aloqa muhandisligi kuchlariga qabul qilindingiz!!! Tabriklaymiz"
+    },
+    {
+        "id": 15,
+        "is_barg": true,
+        "natija": "Kiberxavsizlik kuchlariga qabul qilindingiz!!! Tabriklaymiz"
+    }
+]

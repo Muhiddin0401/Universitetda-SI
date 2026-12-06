@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUU - Login</title>
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f4f4; }
+        #header { background: #004080; color: #fff; padding: 1rem; display: flex; justify-content: space-between; align-items: center; }
+        #logo a { color: #fff; font-size: 1.5rem; text-decoration: none; }
+        #nav ul { list-style: none; display: flex; align-items: center; }
+        #nav ul li { margin: 0 10px; }
+        #nav ul li a, #nav ul li select { color: white; text-decoration: none; padding: 8px 12px; border-radius: 5px; background: transparent; transition: 0.3s; }
+        #nav ul li a.button.primary { background: #00aaff; color: #fff; }
+        #nav ul li a:hover { background: rgba(255, 255, 255, 0.2); }
+        .login-container { max-width: 400px; margin: 80px auto; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+        .login-container h2 { margin-bottom: 20px; color: #333; text-align: center; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 6px; font-weight: bold; color: #555; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+        .login-btn { width: 100%; background-color: #004080; color: white; padding: 12px; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; margin-top: 10px; }
+        .login-btn:hover { background-color: #003060; }
+        .error-message { color: red; font-size: 14px; margin-top: 10px; }
+        @media screen and (max-width: 600px) { #nav ul { flex-direction: column; } }
+        .success-message { display: none; position: fixed; top: 20px; right: 20px; background-color: #28a745; color: white; padding: 10px 20px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); z-index: 1000; font-size: 14px; animation: fadeOut 2s forwards; }
+        @keyframes fadeOut { 0% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; display: none; } }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <h1 id="logo">
+            <a href="{% url 'index' %}">GUU</a>
+            <img src="{% static 'images/GUULOGO.png' %}" alt="GUU Logo" style="height: 40px; vertical-align: middle; margin-left: 10px;" />
+        </h1>
+        <nav id="nav">
+            <ul>
+                <li><a href="{% url 'index' %}">Bosh sahifa</a></li>
+                <li><a href="#" class="button primary">Registratsiya</a></li>
+                <li>
+                    <select onchange="location=this.value;">
+                        <option value="#">O‘zbekcha</option>
+                        <option value="#">Русский</option>
+                        <option value="#">English</option>
+                    </select>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <div class="login-container">
+        <h2>Kirish</h2>
+        <div>
+            <div class="form-group">
+                <label for="username">Foydalanuvchi nomi</label>
+                <input type="text" id="username" name="username" placeholder="Foydalanuvchi nomingizni kiriting" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Parol</label>
+                <input type="password" id="password" name="password" placeholder="Parolingizni kiriting" required>
+            </div>
+            <button type="button" class="login-btn" onclick="login()">Kirish</button>
+            <p class="error-message" id="error"></p>
+        </div>
+    </div>
+    <div id="successMessage" class="success-message">
+        Muvaffaqiyatli kirdingiz!
+    </div>
+    <script>
+        async function login() {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const response = await fetch("{% url 'login' %}", {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username, password })
+            });
+            const result = await response.json();
+            const message = document.getElementById('successMessage');
+            const error = document.getElementById('error');
+            if (result.status === 'success') {
+                message.style.display = 'block';
+                setTimeout(() => { message.style.display = 'none'; }, 3000);
+            } else {
+                error.textContent = result.message;
+            }
+        }
+    </script>
+</body>
+</html>

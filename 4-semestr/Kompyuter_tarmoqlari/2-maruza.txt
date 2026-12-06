@@ -1,0 +1,33 @@
+Mavzu: (2-D)Tarmoq qurishning asosiy tamoyillari
+
+	Kompyuter tarmog'i turli amaliy vazifalarni birgalikda hal qilish imkonini
+beradi, tarmoqda mavjud bo'lgan resurslardan(axborot,hisoblash,aloqa) foydalanish
+darajasini oshiriadi va ularga masofadan kirishni taminlaydi.
+	Kompyuter tarmog'i axborotni qayta ishlovchi va boshqa shu kabi tizimlar 
+bilan o'zaro bog'langan aparat va dasturiy qismlardan tashkil topgan tizimdir.
+Tarmoq aparat qismlariga kompyuterlar va aloqa uskunalari, dasturiy qismlariga 
+tamoq aperatsion tizimlari va tarmoq ilovalari kiradi. Kompyuter tormog'i imkoniyati 
+tarmoqqa ulangan kompyuterlar xusuiyati bilan aniqlanadi. Biroq, bunda aloqa 
+uskunalari ham(kabel tizimlari, takrorlagichlar, ko'priklar, marshuritizatorlar va
+boshqalar) teng darajada muhim o'rin tutadi. Tarmoqlarning samarali ishlashi uchun 
+maxsus operatsion tizimlardan foydalaniladi, ular shaxsiy operatsion tizimlardan farqli
+o'laroq kompyuter tarmog'ining ishlashini boshqarish uchun maxsus vazifarani hal
+qilishga mo'ljallangan, bular tarmoq operatsion tizimlaridir.
+	Tarmoq operatsion tizimlari kompyuterlarga o'rnatiladi. Tarmoq ilovalari 
+taqmoqoperatsion tizimlarining imkoniyatlarini kengaytiruvchi dasturiy majmualardir. 
+Ular orasida pochta dasturlari, jamoviy ish tizimlari, tarmoq bazalari va boshqalarni 
+ko'rsatish mumkin.Tarixan kompyuterlarni tarmoqqa ulashning asosiy maqsadi 
+kompyuter resurslri bo'lishiedi. Tarmoqqa ulangan kompyuterlarning foydalanuvchilari 
+yoki ushbu kompyuterlarda ishlaydigan programmalar aftomatik ravishda tarmoqdagi
+boshqa kompyuterlardagi turli xil manbalarga kirishlari mumkin. Jumladan:
+- Tashqi xotira qurilma xotiralarida saqlangan ma'lumotlarga
+- Printerlar, skinerlar va boshqa priferiya qurilmalariga
+- Hisoblash quvatiga(boshqa kompyuterlarda dasturini masofadan ishga tushirish
+Turli xil kompyuterlarning foydalanuvchilariga tarmoq resurslarini ulnish imkoniyatini        
+berish uchun kompyuterlar tarmoq vositalari bilan jihozlangan bo'lishi kerak. 
+	Kompyuter tarmoqlarining funksional elementlari tarmoqqa ulangan barcha 
+qurilmalarni resurslarga bo'lgan munosibatlari bo'yicha
+3 ta funksional guruhga bo'lish mumkin
+- Ishchi stansiyalar, stansiyalar
+- Aloqa muhiti
+_ Aloqa uskunalari
