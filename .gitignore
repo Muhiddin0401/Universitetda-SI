@@ -1,0 +1,49 @@
+# GitHub'ga yuklanmaydigan papka (o'chirilishi kerak bo'lgan fayllar)
+_olib_tashlangan/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vs/
+*.iml
+.vscode/*
+!.vscode/launch.json
+
+# Build natijalari
+*.exe
+*.dll
+*.obj
+*.o
+bin/Debug/
+bin/Release/
+obj/
+cmake-build-*/
+out/
+build/
+.dart_tool/
+.gradle/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.csproj.user
+staticfiles/
+
+# Ma'lumotlar bazasi va katta ma'lumotlar
+*.sqlite3
+*.db
+*.zip
+*.bz2
+*.jsonl
+uzwiki_corpus_test.json
+6-semestr/Tabiiy_tilga_ishlov_berish/07_kitoblar_korpusi/Kitoblar/
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
