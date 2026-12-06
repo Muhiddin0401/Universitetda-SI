@@ -1,0 +1,146 @@
+import json
+import re
+
+KEYWORDS_FILE = "ner_database.json"
+
+with open(KEYWORDS_FILE, "r", encoding="utf-8") as f:
+    keywords = json.load(f)
+
+def find_entities_from_list(text, words, entity_type):
+    results = []
+    words = sorted(words, key=len, reverse=True)
+
+    for word in words:
+        pattern = r"(?<!\w)" + re.escape(word) + r"(?!\w)"
+
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            results.append({
+                "entity": match.group(),
+                "type": entity_type,
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return results
+
+def find_dates(text):
+    results = []
+    patterns = [
+        r"\b\d{4}-yil\b",
+        r"\b\d{1,2}\.\d{1,2}\.\d{4}\b",
+        r"\b\d{1,2}-[A-Za-zА-Яа-яЁёЎўҚқҒғҲҳʻʼ'']+ \d{4}-yil\b"
+    ]
+
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            results.append({
+                "entity": match.group(),
+                "type": "DATE",
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return results
+
+def find_money(text):
+    results = []
+    patterns = [
+        r"\b\d+[ ]?(soʻm|so'm|dollar|usd|yevro)\b",
+        r"\b\d+[.,]?\d*[ ]?(million|mln|milliard)[ ]?(soʻm|so'm|dollar|usd|yevro)?\b"
+    ]
+
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            results.append({
+                "entity": match.group(),
+                "type": "MONEY",
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return results
+
+def find_numbers(text):
+    results = []
+    patterns = [
+        r"\b\d+[.,]?\d*[ ]?(kg|km|m|sm|litr|metr|km²|GB|MB|TB)\b",
+        r"\b\d+[.,]?\d*%\b",
+        r"\b\d+[.,]?\d*[ ]?°C\b",
+    ]
+
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            results.append({
+                "entity": match.group(),
+                "type": "NUMBER",
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return results
+
+def find_times(text):
+    results = []
+    patterns = [
+        r"\bsoat \d{1,2}:\d{2}\b",
+        r"\b\d{4}-yil \w+\b",
+        r"\b(yanvar|fevral|mart|aprel|may|iyun|iyul|avgust|sentabr|oktabr|noyabr|dekabr)\b",
+        r"\b(dushanba|seshanba|chorshanba|payshanba|juma|shanba|yakshanba)\b",
+    ]
+
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            results.append({
+                "entity": match.group(),
+                "type": "TIME",
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return results
+
+def remove_overlaps(entities):
+    entities = sorted(entities, key=lambda x: (x["start"], -(x["end"] - x["start"])))
+    result = []
+
+    for ent in entities:
+        has_overlap = False
+
+        for saved in result:
+            if ent["start"] < saved["end"] and ent["end"] > saved["start"]:
+                has_overlap = True
+                break
+
+        if not has_overlap:
+            result.append(ent)
+
+    return result
+
+def ner(text):
+    entities = []
+
+    entities.extend(find_entities_from_list(text, keywords.get("ORGANIZATION", []), "ORGANIZATION"))
+    entities.extend(find_entities_from_list(text, keywords.get("PERSON", []), "PERSON"))
+    entities.extend(find_entities_from_list(text, keywords.get("LOCATION", []), "LOCATION"))
+    entities.extend(find_entities_from_list(text, keywords.get("TIME", []), "TIME"))
+    entities.extend(find_entities_from_list(text, keywords.get("NUMBER", []), "NUMBER"))
+    entities.extend(find_dates(text))
+    entities.extend(find_money(text))
+    entities.extend(find_numbers(text))
+    entities.extend(find_times(text))
+
+    entities = remove_overlaps(entities)
+    entities = sorted(entities, key=lambda x: x["start"])
+
+    return entities
+
+if __name__ == "__main__":
+    matn = input("Matn kiriting: ")
+    natija = ner(matn)
+
+    print("\nTopilgan obyektlar:")
+    if not natija:
+        print("Hech qanday obyekt topilmadi.")
+    else:
+        for item in natija:
+            print(f"{item['entity']} -> {item['type']}")

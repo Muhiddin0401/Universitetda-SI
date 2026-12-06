@@ -1,0 +1,87 @@
+﻿@page
+@model LearningCenter.Pages.Dashboard.IndexModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<section class="dashboard">
+    <div class="container">
+        <!-- Xush kelibsiz -->
+        <div class="welcome-bar">
+            <div>
+                <h1>Xush kelibsiz, <span class="highlight">@Model.FullName</span>! 👋</h1>
+                <p>Bugun ham o'rganishda davom eting</p>
+            </div>
+            <a href="/Courses" class="btn btn-primary">+ Yangi kurs</a>
+        </div>
+
+        <!-- Statistika kartalar -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalEnrollments</h3>
+                    <p>Jami kurslar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <h3>@Model.CompletedCourses</h3>
+                    <p>Tugatilgan</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⏳</div>
+                <div class="stat-info">
+                    <h3>@Model.InProgressCourses</h3>
+                    <p>Davom etayotgan</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-info">
+                    <h3>@Model.Certificates</h3>
+                    <p>Sertifikatlar</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mening kurslarim -->
+        <div class="section-header">
+            <h2>Mening kurslarim</h2>
+        </div>
+
+        @if (Model.Enrollments.Count == 0)
+        {
+            <div class="empty-state">
+                <div class="empty-icon">📭</div>
+                <h3>Hali kurs yo'q</h3>
+                <p>Birinchi kursingizni boshlang!</p>
+                <a href="/Courses" class="btn btn-primary">Kurslarni ko'rish</a>
+            </div>
+        }
+        else
+        {
+            <div class="courses-grid">
+                @foreach (var enrollment in Model.Enrollments)
+                {
+                    <div class="enrolled-card">
+                        <div class="course-icon">📘</div>
+                        <div class="course-info">
+                            <h3>@enrollment.Course!.Title</h3>
+                            <p>@enrollment.Course.Category</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: @enrollment.ProgressPercent%"></div>
+                            </div>
+                            <span class="progress-text">@enrollment.ProgressPercent% bajarildi</span>
+                        </div>
+                        <span class="status @(enrollment.IsCompleted ? "completed" : "active")">
+                            @(enrollment.IsCompleted ? "✅ Tugatildi" : "▶ Davom etish")
+                        </span>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+</section>

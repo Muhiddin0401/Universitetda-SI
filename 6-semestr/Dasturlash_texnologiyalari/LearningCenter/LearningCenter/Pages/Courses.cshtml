@@ -1,0 +1,81 @@
+﻿@page
+@model LearningCenter.Pages.CoursesModel
+@{
+    ViewData["Title"] = "Kurslar";
+}
+
+<section class="page-header">
+    <div class="container">
+        <h1>Barcha Kurslar</h1>
+        <p>O'zingizga mos kursni toping</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterCourses('all', this)">Barchasi</button>
+            <button class="filter-btn" onclick="filterCourses('programming', this)">Dasturlash</button>
+            <button class="filter-btn" onclick="filterCourses('design', this)">Dizayn</button>
+            <button class="filter-btn" onclick="filterCourses('business', this)">Biznes</button>
+        </div>
+
+        <div class="courses-grid">
+            @foreach (var course in Model.Courses)
+            {
+                <div class="course-card" data-category="@course.Category">
+                    <div class="course-icon">
+                        @if (course.Category == "programming")
+                        {
+                            <text>💻</text>
+                        }
+                        else if (course.Category == "design")
+                        {
+
+                            <text>🎨</text>
+                        }
+                        else if (course.Category == "business")
+                        {
+
+                            <text>📈</text>
+                        }
+                        else
+                        {
+
+                            <text>📚</text>
+                        }
+                    </div>
+
+                    <h3>@course.Title</h3>
+                    <p>@course.Description</p>
+
+                    <div class="course-meta">
+                        <span>⭐ @course.Rating</span>
+                        <span>📚 @course.TotalLessons ta dars</span>
+                    </div>
+
+                    <div class="course-price">
+                        <strong>@course.Price.ToString("N0") so'm</strong>
+
+                        @if (User.Identity!.IsAuthenticated &&
+                                            Model.EnrolledCourseIds.Contains(course.Id))
+                        {
+                            <a href="/Dashboard/Index" class="btn btn-small btn-start">
+                                ▶ Boshlash
+                            </a>
+                        }
+                        else
+                        {
+                            <form method="post" asp-page-handler="Enroll">
+                                <input type="hidden" name="courseId" value="@course.Id" />
+                                <button type="submit" class="btn btn-small">
+                                    Ro'yxatdan o'tish
+                                </button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

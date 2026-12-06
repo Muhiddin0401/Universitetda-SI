@@ -1,0 +1,254 @@
+﻿@page
+@model LearningCenter.Pages.Admin.StatsModel
+@{
+    ViewData["Title"] = "Statistika";
+}
+
+<section class="admin-panel">
+    <div class="container">
+
+        <!-- Header -->
+        <div class="admin-header">
+            <div>
+                <h1>📊 Statistika</h1>
+                <p>Batafsil hisobotlar va tahlillar</p>
+            </div>
+            <a href="/Admin/Index" class="btn-outline-dark">← Admin panel</a>
+        </div>
+
+        <!-- Oy tanlash filter -->
+        <div class="filter-card">
+            <form method="get" class="filter-form">
+                <div class="form-group">
+                    <label>Yil</label>
+                    <select name="year">
+                        @for (int y = DateTime.Now.Year; y >= DateTime.Now.Year - 3; y--)
+                        {
+                            <option value="@y" selected="@(y == Model.SelectedYear)">@y</option>
+                        }
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Oy</label>
+                    <select name="month">
+                        @for (int m = 1; m <= 12; m++)
+                        {
+                            var mn = new DateTime(2000, m, 1).ToString("MMMM");
+                            <option value="@m" selected="@(m == Model.SelectedMonth)">@mn</option>
+                        }
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Ko'rish</button>
+            </form>
+        </div>
+
+        <!-- Umumiy statistika -->
+        <h2 class="stat-section-title">📌 Umumiy ko'rsatkichlar</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalUsers</h3>
+                    <p>Jami foydalanuvchilar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalCourses</h3>
+                    <p>Jami kurslar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📝</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalEnrollments</h3>
+                    <p>Jami yozilishlar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">▶️</div>
+                <div class="stat-info">
+                    <h3>@Model.ActiveLearners</h3>
+                    <p>Hozir o'qiyotganlar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalRevenue.ToString("N0") so'm</h3>
+                    <p>Jami daromad</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tanlangan oy -->
+        <h2 class="stat-section-title">📅 @Model.SelectedMonthName statistikasi</h2>
+        <div class="stats-grid">
+            <div class="stat-card highlight-card">
+                <div class="stat-icon">🆕</div>
+                <div class="stat-info">
+                    <h3>@Model.MonthNewUsers</h3>
+                    <p>Yangi foydalanuvchilar</p>
+                </div>
+            </div>
+            <div class="stat-card highlight-card">
+                <div class="stat-icon">📋</div>
+                <div class="stat-info">
+                    <h3>@Model.MonthNewEnrollments</h3>
+                    <p>Kursga yozilganlar</p>
+                </div>
+            </div>
+            <div class="stat-card highlight-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <h3>@Model.MonthCompleted</h3>
+                    <p>Kursni tugatganlar</p>
+                </div>
+            </div>
+            <div class="stat-card highlight-card">
+                <div class="stat-icon">💳</div>
+                <div class="stat-info">
+                    <h3>@Model.MonthRevenue.ToString("N0") so'm</h3>
+                    <p>Oylik daromad</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Oxirgi 6 oy dinamikasi -->
+        <div class="admin-section">
+            <h2>📈 Oxirgi 6 oy dinamikasi</h2>
+            <div class="monthly-chart">
+                @foreach (var row in Model.MonthlyData)
+                {
+                    var maxEnroll = Model.MonthlyData.Max(m => m.Enrollments);
+                    var barH = maxEnroll > 0
+                    ? (row.Enrollments * 100 / maxEnroll) : 0;
+                    <div class="month-col">
+                        <div class="month-bar-wrap">
+                            <span class="bar-val">@row.Enrollments</span>
+                            <div class="month-bar" style="height:@barH%"></div>
+                        </div>
+                        <div class="month-label">@row.MonthName</div>
+                        <div class="month-revenue">@row.Revenue.ToString("N0")</div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Kurs statistikasi -->
+        <div class="admin-section">
+            <h2>📚 Kurslar bo'yicha statistika</h2>
+            <div class="admin-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kurs nomi</th>
+                            <th>Kategoriya</th>
+                            <th>Narx</th>
+                            <th>Jami o'quvchi</th>
+                            <th>@Model.SelectedMonthName da</th>
+                            <th>O'qiyotgan</th>
+                            <th>Tugatgan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var c in Model.CourseStats)
+                        {
+                            <tr>
+                                <td><strong>@c.Title</strong></td>
+                                <td><span class="badge-cat">@c.Category</span></td>
+                                <td>@c.Price.ToString("N0") so'm</td>
+                                <td>@c.TotalEnrolled kishi</td>
+                                <td>
+                                    <span class="badge-new">+@c.MonthEnrolled</span>
+                                </td>
+                                <td>@c.Active kishi</td>
+                                <td>@c.Completed kishi</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Faol o'quvchilar -->
+        <div class="admin-section">
+            <h2>▶️ Hozir o'qiyotganlar</h2>
+            <div class="admin-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ism</th>
+                            <th>Email</th>
+                            <th>Faol kurslar</th>
+                            <th>O'rtacha progress</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var u in Model.ActiveUsers)
+                        {
+                            <tr>
+                                <td><strong>@u.FullName</strong></td>
+                                <td>@u.Email</td>
+                                <td>@u.ActiveCourses ta kurs</td>
+                                <td>
+                                    <div class="mini-bar">
+                                        <div class="mini-fill" style="width:@u.Progress%"></div>
+                                    </div>
+                                    <span style="font-size:0.75rem;color:#888">@u.Progress%</span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- To'lovlar -->
+        <div class="admin-section">
+            <h2>💳 @Model.SelectedMonthName to'lovlari</h2>
+            @if (!Model.RecentPayments.Any())
+            {
+                <div class="empty-state">
+                    <div class="empty-icon">💳</div>
+                    <p>Bu oyda to'lov amalga oshirilmagan</p>
+                </div>
+            }
+            else
+            {
+                <div class="admin-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Foydalanuvchi</th>
+                                <th>Kurs</th>
+                                <th>Summa</th>
+                                <th>Holat</th>
+                                <th>Sana</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var p in Model.RecentPayments)
+                            {
+                                <tr>
+                                    <td><strong>@p.UserName</strong></td>
+                                    <td>@p.CourseName</td>
+                                    <td>@p.Amount.ToString("N0") so'm</td>
+                                    <td>
+                                        <span class="@(p.Status == "Completed" ?
+                                                                    "badge-active" : "badge-inactive")">
+                                            @p.Status
+                                        </span>
+                                    </td>
+                                    <td>@p.Date.ToString("dd.MM.yyyy")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+
+    </div>
+</section>

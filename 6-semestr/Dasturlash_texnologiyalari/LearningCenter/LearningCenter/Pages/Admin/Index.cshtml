@@ -1,0 +1,137 @@
+﻿@page
+@model LearningCenter.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+<section class="admin-panel">
+    <div class="container">
+
+        <!-- Header -->
+        <div class="admin-header">
+            <h1>⚙️ Admin Panel</h1>
+            <p>Learning Center boshqaruv markazi</p>
+        </div>
+
+        <!-- Umumiy statistika -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalUsers</h3>
+                    <p>Jami foydalanuvchilar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📚</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalCourses</h3>
+                    <p>Jami kurslar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📝</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalEnrollments</h3>
+                    <p>Jami yozilishlar</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <h3>@Model.TotalRevenue.ToString("N0") so'm</h3>
+                    <p>Jami daromad</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tezkor havolalar -->
+        <div class="quick-links">
+            <a href="/Admin/Courses" class="quick-card">
+                <span>📚</span>
+                <h3>Kurslarni boshqarish</h3>
+                <p>Qo'shish, tahrirlash, o'chirish</p>
+            </a>
+            <a href="/Admin/Users" class="quick-card">
+                <span>👥</span>
+                <h3>Foydalanuvchilar</h3>
+                <p>O'quvchilar ro'yxati</p>
+            </a>
+            <a href="/Admin/Payments" class="quick-card">
+                <span>💳</span>
+                <h3>To'lovlar</h3>
+                <p>To'lov tarixi</p>
+            </a>
+            <a href="/Admin/Stats" class="quick-card">
+                <span>📊</span>
+                <h3>Statistika</h3>
+                <p>Batafsil hisobotlar</p>
+            </a>
+        </div>
+
+        <!-- So'nggi foydalanuvchilar -->
+        <div class="admin-section">
+            <div class="section-header">
+                <h2>So'nggi foydalanuvchilar</h2>
+                <a href="/Admin/Users" class="btn btn-small">Barchasi</a>
+            </div>
+            <div class="admin-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ism</th>
+                            <th>Email</th>
+                            <th>Kurslar</th>
+                            <th>Sana</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var user in Model.RecentUsers)
+                        {
+                            <tr>
+                                <td>@user.FullName</td>
+                                <td>@user.Email</td>
+                                <td>@user.Enrollments.Count ta</td>
+                                <td>@user.CreatedAt.ToString("dd.MM.yyyy")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- So'nggi kurslar -->
+        <div class="admin-section">
+            <div class="section-header">
+                <h2>Kurslar</h2>
+                <a href="/Admin/Courses" class="btn btn-small">Boshqarish</a>
+            </div>
+            <div class="admin-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kurs nomi</th>
+                            <th>Kategoriya</th>
+                            <th>Narx</th>
+                            <th>O'quvchilar</th>
+                            <th>Reyting</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var course in Model.Courses)
+                        {
+                            <tr>
+                                <td>@course.Title</td>
+                                <td><span class="badge-cat">@course.Category</span></td>
+                                <td>@course.Price.ToString("N0") so'm</td>
+                                <td>@course.Enrollments.Count ta</td>
+                                <td>⭐ @course.Rating</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</section>
